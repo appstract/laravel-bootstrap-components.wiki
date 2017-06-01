@@ -18,12 +18,14 @@ Slots:
 
 <details>
     <summary>Button group</summary>
+
 ```blade
 @component('bootstrap-components::pagination')
   <button type="button" class="btn btn-secondary">First button</button>
   <button type="button" class="btn btn-secondary">Second button</button>
 @endcomponent
 ```
+
 Arguments:
 - class
 

@@ -13,29 +13,37 @@ Arguments:
 - animate => true / false
 </details>
 
+<details>
+    <summary>Button group</summary>
+</details>
 
-### Button group
+<details>
+    <summary>Cards</summary>
+</details>
+
+<details>
+    <summary>Carousel</summary>
+</details>
+
+<details>
+    <summary>Collapse</summary>
+</details>
+
+<details>
+    <summary>Dropdowns</summary>
+</details>
+
+<details>
+    <summary>Forms</summary>
+</details>
 
 
-### Cards
+<details>
+    <summary>Input group</summary>
+</details>
 
-
-### Carousel
-
-
-### Collapse
-
-
-### Dropdowns
-
-
-### Forms
-
-
-### Input group
-
-
-### Jumbotron
+<details>
+    <summary>Jumbotron</summary>
 
 ```blade
 @component('bootstrap-components::jumbotron')
@@ -52,20 +60,27 @@ Arguments:
 
 Slots:
 - heading
+</details>
 
-### List group
+<details>
+    <summary>List group</summary>
+</details>
+
+<details>
+    <summary>Navs</summary>
+</details>
+
+<details>
+    <summary>Navbar</summary>
+</details>
+
+<details>
+    <summary>Pagination</summary>
+</details>
 
 
-### Navs
-
-
-### Navbar
-
-
-### Pagination
-
-
-### Progressbar
+<details>
+    <summary>Progressbar</summary>
 
 ```blade
 @component('bootstrap-components::progress', ['value' => 75]) 
@@ -104,3 +119,4 @@ Arguments:
 Slots:
 - title
 - footer
+</details>

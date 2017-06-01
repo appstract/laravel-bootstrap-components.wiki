@@ -91,10 +91,16 @@ Slots:
     <summary>Pagination</summary>
 
 ```blade
-@component('bootstrap-components::pagination') 
+@component('bootstrap-components::pagination', ['pagination' => ['Home' => '/home', 'About' => '/about']) 
     // Slot
 @endcomponent
 ```
+Arguments:
+- class
+- pagination
+
+Slots:
+- extra content / items (default slot)
 </details>
 
 

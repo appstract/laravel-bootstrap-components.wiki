@@ -49,6 +49,19 @@ Arguments:
 
 ### Progressbar
 
+```blade
+@component('bootstrap-components::progress', ['value' => 75]) 
+    // Extra bars
+@endcomponent
+```
+Arguments:
+- class
+- value
+- min (default: 0)
+- max (default: 100)
+
+Slots:
+- extra bars (default slot)
 
 ### Modal
 
@@ -66,7 +79,7 @@ Arguments:
 @endcomponent
 ```
 Arguments:
-- animation (default fade)
+- animation (default: fade)
 - class
 - id
 

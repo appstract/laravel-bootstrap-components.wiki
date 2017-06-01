@@ -11,10 +11,24 @@ Arguments:
 - class
 - dismissible => true / false
 - animate => true / false
+
+Slots:
+- Message (default slot)
 </details>
 
 <details>
     <summary>Button group</summary>
+```blade
+@component('bootstrap-components::pagination')
+  <button type="button" class="btn btn-secondary">First button</button>
+  <button type="button" class="btn btn-secondary">Second button</button>
+@endcomponent
+```
+Arguments:
+- class
+
+Slots:
+- content (default slot)
 </details>
 
 <details>

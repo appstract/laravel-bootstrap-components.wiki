@@ -1,4 +1,5 @@
-### Alert
+<details>
+  <summary>Alert</summary>
 
 ```blade
 @component('bootstrap-components::alert', ['severity' => 'danger'])
@@ -10,6 +11,8 @@ Arguments:
 - class
 - dismissible => true / false
 - animate => true / false
+</details>
+
 
 ### Button group
 

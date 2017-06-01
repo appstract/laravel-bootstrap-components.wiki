@@ -89,6 +89,12 @@ Slots:
 
 <details>
     <summary>Pagination</summary>
+
+```blade
+@component('bootstrap-components::pagination') 
+    // Slot
+@endcomponent
+```
 </details>
 
 

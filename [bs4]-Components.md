@@ -47,11 +47,11 @@ Arguments:
 
 ```blade
 @component('bootstrap-components::jumbotron')
-        @slot('heading')
-            Jumbotron
-        @endslot
+    @slot('heading')
+        Jumbotron
+    @endslot
 
-        Hello world!
+    Hello world!
 @endcomponent
 ```
 Arguments:
@@ -91,7 +91,7 @@ Slots:
     <summary>Pagination</summary>
 
 ```blade
-@component('bootstrap-components::pagination', ['pagination' => ['Home' => '/home', 'About' => '/about']) 
+@component('bootstrap-components::pagination', ['pagination' => ['Home' => '/home', 'About' => '/about']]) 
     // Slot
 @endcomponent
 ```

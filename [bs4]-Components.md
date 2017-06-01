@@ -91,7 +91,7 @@ Slots:
     <summary>Pagination</summary>
 
 ```blade
-@component('bootstrap-components::pagination']) 
+@component('bootstrap-components::pagination', ['pagination' => ['1' => '?page=1', '2' => '?page=2']) 
     // Slot
 @endcomponent
 ```

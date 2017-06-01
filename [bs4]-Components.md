@@ -95,8 +95,10 @@ Arguments:
 
 Slots:
 - extra bars (default slot)
+</details>
 
-### Modal
+<details>
+    <summary>Modal</summary>
 
 ```blade
 @component('bootstrap-components::modal')

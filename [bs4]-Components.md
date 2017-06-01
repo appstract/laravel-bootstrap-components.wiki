@@ -34,6 +34,21 @@ Arguments:
 
 ### Jumbotron
 
+```blade
+@component('bootstrap-components::jumbotron')
+        @slot('heading')
+            Jumbotron
+        @endslot
+
+        Hello world!
+@endcomponent
+```
+Arguments:
+- class
+- fullwidth => true / false
+
+Slots:
+- heading
 
 ### List group
 

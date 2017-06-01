@@ -20,7 +20,7 @@ Slots:
     <summary>Button group</summary>
 
 ```blade
-@component('bootstrap-components::pagination')
+@component('bootstrap-components::button-group')
   <button type="button" class="btn btn-secondary">First button</button>
   <button type="button" class="btn btn-secondary">Second button</button>
 @endcomponent

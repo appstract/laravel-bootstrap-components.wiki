@@ -147,7 +147,7 @@ Slots:
 
     This is the content of the modal
 
-    @slot('title')
+    @slot('footer')
         This is the footer
     @endslot
 @endcomponent

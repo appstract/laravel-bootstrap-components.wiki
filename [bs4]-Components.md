@@ -60,10 +60,23 @@ Arguments:
 
 Slots:
 - heading
+- content (default slot)
 </details>
 
 <details>
     <summary>List group</summary>
+
+```blade
+@component('bootstrap-components::list-group', ['items' => ['foo', 'bar', 'baz']])
+    <li class="list-group-item">Some more <strong>complex</strong> html items</li>
+@endcomponent
+```
+Arguments:
+- class
+- items
+
+Slots:
+- extra items (default slot)
 </details>
 
 <details>

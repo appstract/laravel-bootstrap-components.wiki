@@ -161,3 +161,22 @@ Slots:
 - title
 - footer
 </details>
+
+<details>
+    <summary>Figure</summary>
+
+```blade
+@component('bootstrap-components::figure')
+    <img src="/image.png">
+
+    @slot('caption')
+        This is the caption.
+    @endslot
+@endcomponent
+```
+Arguments:
+- class
+
+Slots:
+- caption
+</details>

@@ -180,3 +180,22 @@ Arguments:
 Slots:
 - caption
 </details>
+
+<details>
+    <summary>Table</summary>
+
+```blade
+@component('bootstrap-components::table')
+    <tbody>
+        <tr>
+            <td>Content<td>
+        </tr>
+    <tbody>
+@endcomponent
+```
+Arguments:
+- class
+
+Slots:
+- table (default slot)
+</details>

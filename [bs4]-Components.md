@@ -27,6 +27,16 @@ Slots:
 </details>
 
 <details>
+    <summary>Breadcrumb</summary>
+
+```blade
+@component('bootstrap-components::breadcrumb')
+    // Breadcrumbs
+@endcomponent
+```
+</details>
+
+<details>
     <summary>Button group</summary>
 
 ```blade
@@ -69,6 +79,12 @@ or with Image Cap
 
 <details>
     <summary>Carousel</summary>
+
+```blade
+@component('bootstrap-components::card')
+   // Carousel
+@endcomponent
+```
 </details>
 
 <details>

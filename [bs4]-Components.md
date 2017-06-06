@@ -17,6 +17,15 @@ Slots:
 </details>
 
 <details>
+    <summary>Badge</summary>
+```blade
+@component('bootstrap-components::badge', ['severity' => 'danger', 'pill' => true])
+    This is the badge text
+@endcomponent
+```
+</details>
+
+<details>
     <summary>Button group</summary>
 
 ```blade

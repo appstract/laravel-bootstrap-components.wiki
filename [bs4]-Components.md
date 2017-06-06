@@ -59,20 +59,13 @@ Slots:
 ```blade
 @component('bootstrap-components::card')
     @slot('heading', 'Heading text')
-
+    
+<img class="card-img-top" src="/image.jpg" alt="Image">
+<div class="card-block">
     <h4 class="card-title">Card Title</h4>
     <p class="card-text">This is the card text</p>
     <a href="#" class="btn btn-primary">Go somewhere</a>
-@endcomponent
-```
-
-or with Image Cap
-
-```blade
-@component('bootstrap-components::card', ['image' => ['src' => '/image.jpg', 'alt' => 'Image Alt Text']])
-    <h4 class="card-title">Card Title</h4>
-    <p class="card-text">This is the card text</p>
-    <a href="#" class="btn btn-primary">Go somewhere</a>
+</div>
 @endcomponent
 ```
 </details>

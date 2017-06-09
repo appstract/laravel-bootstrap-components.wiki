@@ -104,6 +104,7 @@ Slots:
                'small' => 'We will never share your email with anyone else.'],
      ]])
 @endcomponent
+```
 </details>
 
 

@@ -93,7 +93,7 @@ Slots:
     <summary>Forms</summary>
 
 ```blade
- @component('bootstrap-components::form', ['fields' => 
+@component('bootstrap-components::form', ['fields' => 
      [
          'name' => ['type' => 'text', 'name' => 'name', 'label' => 'Name', 'placeholder' => 'your name'],
          'email' => [

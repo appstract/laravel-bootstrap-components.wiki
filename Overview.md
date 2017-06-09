@@ -19,4 +19,8 @@ Of course you can also copy the files manually if you only need to edit a few sp
 
 # Components
 
+[Components docs for Bootstrap 4](appstract/laravel-bootstrap-components/wiki/[bs4]-Components)
+
+[Components docs for Bootstrap 3](https://github.com/appstract/laravel-bootstrap-components/wiki/%5Bbs3%5D-Components)
+
 

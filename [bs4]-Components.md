@@ -95,7 +95,27 @@ Slots:
 
 
 <details>
-    <summary>Input group</summary>
+  <summary>Input group</summary>
+
+```blade
+@component('bootstrap-components::input-group', ['size' => 'md', 'side' => 'right'])
+    @slot('addon')
+        @
+    @endslot
+
+    @slot('placeholder')
+        username
+    @endslot
+@endcomponent
+```
+Arguments:
+- size => sm / md / lg (required)
+- side => left / right (required)
+- class
+
+Slots:
+- addon
+- placeholder
 </details>
 
 <details>

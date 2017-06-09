@@ -91,6 +91,19 @@ Slots:
 
 <details>
     <summary>Forms</summary>
+
+```blade
+ @component('bootstrap-components::form', ['fields' => 
+     [
+         'name' => ['type' => 'text', 'name' => 'name', 'label' => 'Name', 'placeholder' => 'your name'],
+         'email' => [
+               'type' => 'email', 
+               'name' => 'email', 
+               'label' => 'Email', 
+               'placeholder' => 'your email', 
+               'small' => 'We will never share your email with anyone else.'],
+     ]])
+@endcomponent
 </details>
 
 

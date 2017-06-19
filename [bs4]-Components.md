@@ -2,7 +2,7 @@
   <summary>Alert</summary>
 
 ```blade
-@component('bootstrap-components::alert', ['severity' => 'danger'])
+@component('bootstrap::alert', ['severity' => 'danger'])
     This is the alert message
 @endcomponent
 ```
@@ -20,7 +20,7 @@ Slots:
     <summary>Badge</summary>
 
 ```blade
-@component('bootstrap-components::badge', ['severity' => 'danger', 'pill' => true])
+@component('bootstrap::badge', ['severity' => 'danger', 'pill' => true])
     This is the badge text
 @endcomponent
 ```
@@ -30,7 +30,7 @@ Slots:
     <summary>Breadcrumb</summary>
 
 ```blade
-@component('bootstrap-components::breadcrumb')
+@component('bootstrap::breadcrumb')
     // Breadcrumbs
 @endcomponent
 ```
@@ -40,7 +40,7 @@ Slots:
     <summary>Button group</summary>
 
 ```blade
-@component('bootstrap-components::button-group')
+@component('bootstrap::button-group')
   <button type="button" class="btn btn-secondary">First button</button>
   <button type="button" class="btn btn-secondary">Second button</button>
 @endcomponent
@@ -57,7 +57,7 @@ Slots:
     <summary>Cards</summary>
 
 ```blade
-@component('bootstrap-components::card')
+@component('bootstrap::card')
     @slot('header', 'Heading text')
     @slot('footer', 'Footer text')
     
@@ -75,7 +75,7 @@ Slots:
     <summary>Carousel</summary>
 
 ```blade
-@component('bootstrap-components::card')
+@component('bootstrap::card')
    // Carousel
 @endcomponent
 ```
@@ -93,7 +93,7 @@ Slots:
     <summary>Forms</summary>
 
 ```blade
-@component('bootstrap-components::form', ['fields' => 
+@component('bootstrap::form', ['fields' => 
      [
          'name' => ['type' => 'text', 'name' => 'name', 'label' => 'Name', 'placeholder' => 'your name'],
          'email' => [
@@ -112,7 +112,7 @@ Slots:
   <summary>Input group</summary>
 
 ```blade
-@component('bootstrap-components::input-group', ['size' => 'md', 'side' => 'right'])
+@component('bootstrap::input-group', ['size' => 'md', 'side' => 'right'])
     @slot('addon')
         @
     @endslot
@@ -136,7 +136,7 @@ Slots:
     <summary>Jumbotron</summary>
 
 ```blade
-@component('bootstrap-components::jumbotron')
+@component('bootstrap::jumbotron')
     @slot('heading')
         Jumbotron
     @endslot
@@ -157,7 +157,7 @@ Slots:
     <summary>List group</summary>
 
 ```blade
-@component('bootstrap-components::list-group', ['items' => ['foo', 'bar', 'baz']])
+@component('bootstrap::list-group', ['items' => ['foo', 'bar', 'baz']])
     <li class="list-group-item">Some more <strong>complex</strong> html items</li>
 @endcomponent
 ```
@@ -181,7 +181,7 @@ Slots:
     <summary>Pagination</summary>
 
 ```blade
-@component('bootstrap-components::pagination', ['pagination' => ['1' => '?page=1', '2' => '?page=2']]) 
+@component('bootstrap::pagination', ['pagination' => ['1' => '?page=1', '2' => '?page=2']]) 
     // Slot
 @endcomponent
 ```
@@ -196,7 +196,7 @@ Arguments:
     <summary>Progressbar</summary>
 
 ```blade
-@component('bootstrap-components::progress', ['value' => 75]) 
+@component('bootstrap::progress', ['value' => 75]) 
     // Extra bars
 @endcomponent
 ```
@@ -214,7 +214,7 @@ Slots:
     <summary>Modal</summary>
 
 ```blade
-@component('bootstrap-components::modal')
+@component('bootstrap::modal')
     @slot('title')
         This is the title
     @endslot
@@ -240,7 +240,7 @@ Slots:
     <summary>Figure</summary>
 
 ```blade
-@component('bootstrap-components::figure')
+@component('bootstrap::figure')
     <img src="/image.png">
 
     @slot('caption')
@@ -259,7 +259,7 @@ Slots:
     <summary>Table</summary>
 
 ```blade
-@component('bootstrap-components::table')
+@component('bootstrap::table')
     <tbody>
         <tr>
             <td>Content<td>

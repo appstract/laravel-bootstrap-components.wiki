@@ -13,5 +13,5 @@ Only publish the files you need to customize. Because of :point_up:
 
 # Components
 
-[Components docs](https://github.com/appstract/laravel-bootstrap-components/wiki/%5Bbs4%5D-Components)
+[Components docs](https://github.com/appstract/laravel-bootstrap-components/wiki/components)
 

@@ -75,18 +75,10 @@ Slots:
     <summary>Carousel</summary>
 
 ```blade
-@component('bootstrap::card')
+@component('bootstrap::carousel')
    // Carousel
 @endcomponent
 ```
-</details>
-
-<details>
-    <summary>Collapse</summary>
-</details>
-
-<details>
-    <summary>Dropdowns</summary>
 </details>
 
 <details>
@@ -167,14 +159,6 @@ Arguments:
 
 Slots:
 - extra items (default slot)
-</details>
-
-<details>
-    <summary>Navs</summary>
-</details>
-
-<details>
-    <summary>Navbar</summary>
 </details>
 
 <details>

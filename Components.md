@@ -2,12 +2,12 @@
   <summary>Alert</summary>
 
 ```blade
-@component('bootstrap::alert', ['severity' => 'danger'])
+@component('bootstrap::alert', ['type' => 'danger'])
     This is the alert message
 @endcomponent
 ```
 Arguments:
-- severity => success / info / warning / danger (required)
+- type => primary / success / info / warning / danger (required)
 - class
 - dismissible => true / false
 - animate => true / false
@@ -20,7 +20,7 @@ Slots:
     <summary>Badge</summary>
 
 ```blade
-@component('bootstrap::badge', ['severity' => 'danger', 'pill' => true])
+@component('bootstrap::badge', ['type' => 'danger', 'pill' => true])
     This is the badge text
 @endcomponent
 ```
